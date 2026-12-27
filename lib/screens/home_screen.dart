@@ -32,7 +32,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return UiScaffold(
       appBar: UiAppBar(
-        title: 'Dash',
+        title: 'Velocity',
         actions: [
           UiIconButton(
             Icons.speed_rounded,

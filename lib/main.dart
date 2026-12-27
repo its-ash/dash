@@ -68,7 +68,7 @@ class _DashAppState extends State<DashApp> with WidgetsBindingObserver {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Dash',
+      title: 'Velocity',
       home: HomeScreen(controller: _controller, settings: widget.settings, repository: widget.repository),
     );
   }

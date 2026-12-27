@@ -1,18 +1,18 @@
-# Dash
+# Velocity
 
 Offline GPS speedometer with a windshield HUD, speed limit alert and trip log.
 
-**[Website](https://dash.itsash.in)** · **[Download APK](https://github.com/its-ash/dash/releases/latest/download/dash.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://velocity.itsash.in)** · **[Download APK](https://github.com/its-ash/velocity/releases/latest/download/velocity.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
-- **Big speed**: large digits or an analog gauge, in km/h, mph or knots. The screen stays on while Dash is open.
+- **Big speed**: large digits or an analog gauge, in km/h, mph or knots. The screen stays on while Velocity is open.
 - **HUD mode**: full-screen mirrored digits on black, landscape and full brightness, so the speed reflects in the windshield.
 - **Speed limit alert**: set a limit and get a warning colour, a beep and a vibration. It has hysteresis, so it does not flicker around the limit.
 - **Trips**: start, pause and stop. Recording continues with the screen off through a foreground service, with a live speed notification.
-- **Automatic trips**: with Dash open, a trip starts after about 20 seconds above 15 km/h, and ends after 5 minutes without moving (also with the screen off).
+- **Automatic trips**: with Velocity open, a trip starts after about 20 seconds above 15 km/h, and ends after 5 minutes without moving (also with the screen off).
 - **Home-screen widget**: odometer, last trip, and a Start / Stop trip button.
-- **G-force meter**: live acceleration, braking and cornering from the accelerometer. Dash learns which way the phone faces from GPS; without an accelerometer it falls back to GPS.
+- **G-force meter**: live acceleration, braking and cornering from the accelerometer. Velocity learns which way the phone faces from GPS; without an accelerometer it falls back to GPS.
 - **Trip history**: each trip has its route (a plain polyline, no map tiles) colored by speed, with hard braking, hard acceleration and sharp cornering marked on it, plus speed and altitude charts with total climb and descent.
 - **Google Maps**: open any trip in Google Maps, or share a Maps link to it. No API key: it is a plain Maps link with the start, the end and up to 8 stops.
 - **GPS details**: altitude, heading, accuracy and the number of satellites in use and in view.
@@ -22,8 +22,8 @@ Offline GPS speedometer with a windshield HUD, speed limit alert and trip log.
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Dash from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/dash/releases/latest/download/dash.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Velocity from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/velocity/releases/latest/download/velocity.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) and a phone with GPS.
 
@@ -42,7 +42,7 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `dash.apk`. Ash Store and the website pick up the new
+a GitHub release with `velocity.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

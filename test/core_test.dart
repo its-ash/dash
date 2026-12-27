@@ -435,7 +435,7 @@ void main() {
     test('writes a valid track with time, elevation and speed', () {
       final gpx = buildGpx(sampleTrip(points: 3), name: 'A & B <trip>');
       expect(gpx, startsWith('<?xml version="1.0" encoding="UTF-8"?>'));
-      expect(gpx, contains('<gpx version="1.1" creator="Dash"'));
+      expect(gpx, contains('<gpx version="1.1" creator="Velocity"'));
       expect(gpx, contains('A &amp; B &lt;trip&gt;'));
       expect('<trkpt '.allMatches(gpx).length, 3);
       expect(gpx, contains('<trkpt lat="12.000000" lon="77.000000">'));

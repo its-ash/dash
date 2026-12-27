@@ -46,7 +46,7 @@ void main() {
   testWidgets('shows the app bar actions and a searching status before the first fix', (tester) async {
     final platform = FakePlatform();
     await pumpApp(tester, platform: platform, settings: SettingsStore.memory());
-    expect(find.text('Dash'), findsOneWidget);
+    expect(find.text('Velocity'), findsOneWidget);
     expect(find.byTooltip('HUD mode'), findsOneWidget);
     expect(find.byTooltip('Trips'), findsOneWidget);
     expect(find.byTooltip('Settings'), findsOneWidget);

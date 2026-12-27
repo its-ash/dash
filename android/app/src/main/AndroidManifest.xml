@@ -14,7 +14,7 @@
     <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
 
     <application
-        android:label="Dash"
+        android:label="Velocity"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="false"
@@ -52,7 +52,7 @@
         <receiver
             android:name=".DashWidget"
             android:exported="true"
-            android:label="Dash">
+            android:label="Velocity">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
             </intent-filter>

@@ -11,7 +11,7 @@ String _time(int ms) => DateTime.fromMillisecondsSinceEpoch(ms, isUtc: true).toI
 
 /// Serialises a trip as a GPX 1.1 document with one track and one segment.
 /// Speed (m/s) is written as a `<speed>` extension on each point.
-String buildGpx(Trip trip, {String? name, String creator = 'Dash'}) {
+String buildGpx(Trip trip, {String? name, String creator = 'Velocity'}) {
   final title = name ?? 'Dash trip ${_time(trip.startMs)}';
   final b = StringBuffer()
     ..writeln('<?xml version="1.0" encoding="UTF-8"?>')
