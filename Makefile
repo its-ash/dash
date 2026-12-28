@@ -1,4 +1,4 @@
-STORE_ID := velocity
+STORE_ID := dash
 
 .PHONY: run build clean test
 
@@ -16,10 +16,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/dash.apk
+EXTRA_ASSETS := dist/velocity.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/dash.apk
+	@mkdir -p dist && cp "$(APK)" dist/velocity.apk
 
 include store.mk

@@ -118,7 +118,7 @@ class SettingsScreen extends StatelessWidget {
               const UiGap(UiSpace.lg),
               const UiAppearanceSection(),
               const UiGap(UiSpace.lg),
-              const UiUpdateSection(storeId: 'velocity'),
+              const UiUpdateSection(storeId: 'dash'),
             ],
           );
         },

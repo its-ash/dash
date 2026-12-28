@@ -1,4 +1,4 @@
-# Velocity (package: dash / com.itsash.dash)
+# Dash (package: dash / com.itsash.dash)
 
 Offline GPS speedometer for car, bike, cycling and walking. Big digits or analog
 gauge (km/h, mph, knots), mirrored HUD mode for windshield reflection, speed
@@ -72,6 +72,6 @@ closed app start location tracking without background location permission.
 
 ## Release (Ash Store)
 
-- `store.json` (id `dash`, repo its-ash/velocity), `store.mk`, `index.html` + `CNAME` (`velocity.itsash.in`). See `../ash-store/store-kit/STORE.md`.
-- `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with `velocity.apk` -> topics, homepage, Pages. Never create releases, tags or asset names by hand.
+- `store.json` (id `dash`, repo its-ash/dash), `store.mk`, `index.html` + `CNAME` (`dash.itsash.in`). See `../ash-store/store-kit/STORE.md`.
+- `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with `dash.apk` -> topics, homepage, Pages. Never create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync` at the workspace root.
